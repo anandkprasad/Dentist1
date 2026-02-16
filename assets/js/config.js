@@ -6,7 +6,7 @@ const SITE_CONFIG = {
   clinicName: "Dr Sahdev Dental Clinic",
   taglineLine1: "Smile Design & Advanced Dental Care",
   taglineLine2: "Healthy Smiles. Confident You.",
-  logoText: "Dr Sahdev Dental Clinic",
+  logoText: " Dr Sahdev Dental",
 
   primaryPhone: "+91 97115 66571",
   secondaryPhone: "",
